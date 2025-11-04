@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <div class="dashboard">
+        <!-- Left Column -->
+        <div class="left-column">
+            <!-- Credit Card -->
+            <div class="card credit-card">
+                <div class="card-design">
+                    <div class="card-chip"></div>
+                    <div class="visa-logo">VISA</div>
+                    <div class="contactless">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"
+                                stroke="currentColor" stroke-width="2" />
+                            <path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="card-number">•••• 3765 •••• 4329 09/24</div>
+                <div class="add-card">
+                    <button class="add-btn">+</button>
+                </div>
+            </div>
+
+            <!-- Balance Card -->
+            <div class="card balance-card">
+                <div class="balance-header">
+                    <span class="balance-label">Total balance</span>
+                </div>
+                <div class="balance-amount">$ 87,325.96</div>
+                <div class="available-balance">
+                    <span>Available to spend: <strong>$87,325.96</strong></span>
+                </div>
+                <div class="action-buttons">
+                    <button class="btn-primary">Transfer ↗</button>
+                    <button class="btn-secondary">Request ↓</button>
+                    <button class="btn-menu">⋯</button>
+                </div>
+            </div>
+
+            <!-- Recent Transactions -->
+            <div class="card transactions-card">
+                <div class="card-header">
+                    <h3>Recent transactions</h3>
+                    <div class="header-actions">
+                        <button class="search-btn">🔍</button>
+                        <button class="view-all">View all</button>
+                    </div>
+                </div>
+                <div class="transactions-list">
+                    <div class="transaction-item">
+                        <div class="transaction-icon spotify">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" />
+                            </svg>
+                        </div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Spotify</div>
+                            <div class="transaction-meta">07 Feb, 11:18 AM • Subscription</div>
+                        </div>
+                        <div class="transaction-amount negative">- $50.24</div>
+                        <button class="transaction-menu">⋯</button>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon billa">BILLA</div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Billa</div>
+                            <div class="transaction-meta">07 Feb, 11:18 AM • Food & Drinks</div>
+                        </div>
+                        <div class="transaction-amount negative">- $256.58</div>
+                        <button class="transaction-menu">⋯</button>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon transfer">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M3 12h18m-9-9l9 9-9 9" />
+                            </svg>
+                        </div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Transfer</div>
+                            <div class="transaction-meta">06 Feb, 11:18 AM • Income</div>
+                        </div>
+                        <div class="transaction-amount positive">$250.00</div>
+                        <button class="transaction-menu">⋯</button>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon cinema">IMAX</div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Cinema City</div>
+                            <div class="transaction-meta">06 Feb, 11:18 AM • Entertainment</div>
+                        </div>
+                        <div class="transaction-amount negative">- $122.03</div>
+                        <button class="transaction-menu">⋯</button>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon starbucks">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="10" />
+                            </svg>
+                        </div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Starbucks</div>
+                            <div class="transaction-meta">06 Feb, 11:18 AM • Food & Drinks</div>
+                        </div>
+                        <div class="transaction-amount negative">- $10.89</div>
+                        <button class="transaction-menu">⋯</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="right-column">
+            <!-- Statistics Card -->
+            <div class="card statistics-card">
+                <div class="card-header">
+                    <h3>Statistics</h3>
+                    <div class="header-actions">
+                        <select class="period-select">
+                            <option>Monthly</option>
+                        </select>
+                        <button class="search-btn">🔍</button>
+                    </div>
+                </div>
+                <div class="chart-container">
+                    <div class="chart-legend">
+                        <div class="legend-item">
+                            <span class="legend-color blue"></span>
+                            <span class="legend-value">$8,554.79</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color orange"></span>
+                            <span class="legend-value">$6,814.52</span>
+                        </div>
+                    </div>
+                    <div class="chart">
+                        <svg width="100%" height="120" viewBox="0 0 400 120" class="animated-chart">
+                            <!-- Grid lines -->
+                            <defs>
+                                <linearGradient id="blueGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:0.3" />
+                                    <stop offset="100%" style="stop-color:#4A90E2;stop-opacity:0" />
+                                </linearGradient>
+                                <linearGradient id="orangeGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#F5A623;stop-opacity:0.3" />
+                                    <stop offset="100%" style="stop-color:#F5A623;stop-opacity:0" />
+                                </linearGradient>
+                                <filter id="glow">
+                                    <feGaussianBlur stdDeviation="3" result="coloredBlur" />
+                                    <feMerge>
+                                        <feMergeNode in="coloredBlur" />
+                                        <feMergeNode in="SourceGraphic" />
+                                    </feMerge>
+                                </filter>
+                            </defs>
+
+                            <!-- Grid lines -->
+                            <g class="grid-lines" opacity="0.1">
+                                <line x1="0" y1="30" x2="400" y2="30" stroke="#666" stroke-width="0.5" />
+                                <line x1="0" y1="60" x2="400" y2="60" stroke="#666" stroke-width="0.5" />
+                                <line x1="0" y1="90" x2="400" y2="90" stroke="#666" stroke-width="0.5" />
+                            </g>
+
+                            <!-- Area fills -->
+                            <path class="area-blue"
+                                d="M20,80 Q60,70 100,75 T180,65 T260,60 T340,55 T380,50 L380,120 L20,120 Z"
+                                fill="url(#blueGradient)" opacity="0" />
+                            <path class="area-orange"
+                                d="M20,90 Q60,85 100,88 T180,82 T260,78 T340,75 T380,70 L380,120 L20,120 Z"
+                                fill="url(#orangeGradient)" opacity="0" />
+
+                            <!-- Blue line -->
+                            <path class="line-blue" d="M20,80 Q60,70 100,75 T180,65 T260,60 T340,55 T380,50"
+                                stroke="#4A90E2" stroke-width="3" fill="none" filter="url(#glow)" />
+
+                            <!-- Orange line -->
+                            <path class="line-orange" d="M20,90 Q60,85 100,88 T180,82 T260,78 T340,75 T380,70"
+                                stroke="#F5A623" stroke-width="3" fill="none" filter="url(#glow)" />
+
+                            <!-- Data points -->
+                            <g class="data-points">
+                                <!-- Blue line points -->
+                                <circle class="point blue-point" cx="20" cy="80" r="4" fill="#4A90E2" opacity="0" />
+                                <circle class="point blue-point" cx="60" cy="70" r="4" fill="#4A90E2" opacity="0" />
+                                <circle class="point blue-point" cx="100" cy="75" r="4" fill="#4A90E2" opacity="0" />
+                                <circle class="point blue-point" cx="140" cy="68" r="4" fill="#4A90E2" opacity="0" />
+                                <circle class="point blue-point" cx="180" cy="65" r="4" fill="#4A90E2" opacity="0" />
+                                <circle class="point blue-point" cx="220" cy="62" r="4" fill="#4A90E2" opacity="0" />
+                                <circle class="point blue-point" cx="260" cy="60" r="4" fill="#4A90E2" opacity="0" />
+                                <circle class="point blue-point" cx="300" cy="57" r="4" fill="#4A90E2" opacity="0" />
+                                <circle class="point blue-point" cx="340" cy="55" r="4" fill="#4A90E2" opacity="0" />
+                                <circle class="point blue-point" cx="380" cy="50" r="4" fill="#4A90E2" opacity="0" />
+
+                                <!-- Orange line points -->
+                                <circle class="point orange-point" cx="20" cy="90" r="4" fill="#F5A623" opacity="0" />
+                                <circle class="point orange-point" cx="60" cy="85" r="4" fill="#F5A623" opacity="0" />
+                                <circle class="point orange-point" cx="100" cy="88" r="4" fill="#F5A623" opacity="0" />
+                                <circle class="point orange-point" cx="140" cy="84" r="4" fill="#F5A623" opacity="0" />
+                                <circle class="point orange-point" cx="180" cy="82" r="4" fill="#F5A623" opacity="0" />
+                                <circle class="point orange-point" cx="220" cy="80" r="4" fill="#F5A623" opacity="0" />
+                                <circle class="point orange-point" cx="260" cy="78" r="4" fill="#F5A623" opacity="0" />
+                                <circle class="point orange-point" cx="300" cy="76" r="4" fill="#F5A623" opacity="0" />
+                                <circle class="point orange-point" cx="340" cy="75" r="4" fill="#F5A623" opacity="0" />
+                                <circle class="point orange-point" cx="380" cy="70" r="4" fill="#F5A623" opacity="0" />
+                            </g>
+
+                            <!-- Tooltip -->
+                            <g class="tooltip" opacity="0">
+                                <rect x="0" y="0" width="80" height="30" rx="4" fill="rgba(0,0,0,0.8)" />
+                                <text x="40" y="20" text-anchor="middle" fill="white" font-size="12"
+                                    class="tooltip-text">$0</text>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="chart-months">
+                        <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span>
+                        <span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span>
+                    </div>
+                </div>
+                <div class="statistics-summary">
+                    <div class="stat-item">
+                        <div class="stat-label">Average Income</div>
+                        <div class="stat-value">$12,325.96 <span class="stat-change positive">↑ 14%</span></div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Average Expenses</div>
+                        <div class="stat-value">$8,146.96 <span class="stat-change negative">↓ 8%</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Row -->
+            <div class="bottom-row">
+                <!-- Top Expenses -->
+                <div class="card expenses-card">
+                    <div class="card-header">
+                        <h3>Top expenses</h3>
+                        <button class="card-menu">⋯</button>
+                    </div>
+                    <div class="expense-categories">
+                        <button class="category-btn active">Food & Drinks</button>
+                        <button class="category-btn">Shopping</button>
+                        <button class="category-btn">Health</button>
+                    </div>
+                    <div class="expense-chart">
+                        <div class="expense-amount">$722.03</div>
+                        <div class="chart-bar">
+                            <div class="bar-fill" style="height: 60%"></div>
+                        </div>
+                        <div class="expense-details">
+                            <span>Food & Drinks</span>
+                            <span class="expense-value">$194.70</span>
+                        </div>
+                        <div class="expense-average">Average: $722.03</div>
+                    </div>
+                </div>
+
+                <!-- Payment Schedule -->
+                <div class="card schedule-card">
+                    <div class="card-header">
+                        <h3>Payment schedule</h3>
+                        <button class="card-menu">⋯</button>
+                    </div>
+                    <div class="schedule-list">
+                        <div class="schedule-item">
+                            <div class="schedule-date">
+                                <span class="date-number">16</span>
+                            </div>
+                            <div class="schedule-details">
+                                <div class="schedule-name">Bills</div>
+                                <div class="schedule-amount">$281.17</div>
+                            </div>
+                            <div class="schedule-status">✓</div>
+                        </div>
+
+                        <div class="schedule-item">
+                            <div class="schedule-date">
+                                <span class="date-number">16</span>
+                            </div>
+                            <div class="schedule-details">
+                                <div class="schedule-name">Spotify</div>
+                                <div class="schedule-amount">$181.36</div>
+                            </div>
+                            <div class="schedule-status">✓</div>
+                        </div>
+
+                        <div class="schedule-item upcoming">
+                            <div class="schedule-date yellow">
+                                <span class="date-number">18</span>
+                            </div>
+                            <div class="schedule-details">
+                                <div class="schedule-name">Framer</div>
+                                <div class="schedule-amount">$21.58</div>
+                            </div>
+                        </div>
+
+                        <div class="schedule-item upcoming">
+                            <div class="schedule-date yellow">
+                                <span class="date-number">21</span>
+                            </div>
+                            <div class="schedule-details">
+                                <div class="schedule-name">Adobe</div>
+                                <div class="schedule-amount">$59.25</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Add loading animation
+        document.addEventListener('DOMContentLoaded', function () {
+            const cards = document.querySelectorAll('.card');
+            cards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.1}s`;
+            });
+        });
+
+        // Interactive category buttons
+        document.querySelectorAll('.category-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Smooth hover effects for transaction items
+        document.querySelectorAll('.transaction-item').forEach(item => {
+            item.addEventListener('mouseenter', function () {
+                this.style.transform = 'translateX(8px)';
+            });
+
+            item.addEventListener('mouseleave', function () {
+                this.style.transform = 'translateX(0)';
+            });
+        });
+
+        // Add click ripple effect to buttons
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function (e) {
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.classList.add('ripple');
+
+                this.appendChild(ripple);
+
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            });
+        });
+
+        // Animate numbers on scroll
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.balance-amount, .expense-amount, .stat-value').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Chart interactions
+        const chartData = {
+            blue: [8200, 8400, 8300, 8500, 8600, 8700, 8800, 8900, 9000, 9100],
+            orange: [6500, 6600, 6400, 6700, 6800, 6900, 7000, 7100, 7200, 7300]
+        };
+
+        const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct'];
+
+        // Add tooltip functionality
+        const tooltip = document.querySelector('.tooltip');
+        const tooltipText = document.querySelector('.tooltip-text');
+        const points = document.querySelectorAll('.point');
+
+        points.forEach((point, index) => {
+            const isBlue = point.classList.contains('blue-point');
+            const dataIndex = index % 10;
+            const value = isBlue ? chartData.blue[dataIndex] : chartData.orange[dataIndex];
+            const month = months[dataIndex];
+
+            point.addEventListener('mouseenter', function (e) {
+                const rect = point.getBoundingClientRect();
+                const chartRect = document.querySelector('.chart').getBoundingClientRect();
+
+                tooltipText.textContent = `$${value.toLocaleString()}`;
+
+                const x = parseFloat(point.getAttribute('cx')) - 40;
+                const y = parseFloat(point.getAttribute('cy')) - 40;
+
+                tooltip.setAttribute('transform', `translate(${x}, ${y})`);
+                tooltip.style.opacity = '1';
+
+                // Add pulse effect
+                point.style.animation = 'pulse 0.5s ease-in-out infinite';
+            });
+
+            point.addEventListener('mouseleave', function () {
+                tooltip.style.opacity = '0';
+                point.style.animation = '';
+            });
+
+            // Add click effect
+            point.addEventListener('click', function () {
+                // Create ripple effect
+                const ripple = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+                ripple.setAttribute('cx', point.getAttribute('cx'));
+                ripple.setAttribute('cy', point.getAttribute('cy'));
+                ripple.setAttribute('r', '0');
+                ripple.setAttribute('fill', 'none');
+                ripple.setAttribute('stroke', point.getAttribute('fill'));
+                ripple.setAttribute('stroke-width', '2');
+                ripple.setAttribute('opacity', '0.8');
+
+                document.querySelector('.data-points').appendChild(ripple);
+
+                // Animate ripple
+                ripple.style.animation = 'rippleExpand 0.6s ease-out forwards';
+
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            });
+        });
+
+        // Chart line hover effects
+        const lines = document.querySelectorAll('.line-blue, .line-orange');
+        lines.forEach(line => {
+            line.addEventListener('mouseenter', function () {
+                this.style.strokeWidth = '5';
+                this.style.filter = 'drop-shadow(0 0 10px currentColor)';
+            });
+
+            line.addEventListener('mouseleave', function () {
+                this.style.strokeWidth = '3';
+                this.style.filter = 'url(#glow)';
+            });
+        });
+
+        // Restart animation on chart click
+        document.querySelector('.chart').addEventListener('click', function () {
+            const chart = document.querySelector('.animated-chart');
+            chart.style.animation = 'none';
+            chart.offsetHeight; // Trigger reflow
+            chart.style.animation = 'chartFadeIn 1s ease-out';
+
+            // Restart line animations
+            lines.forEach(line => {
+                line.style.animation = 'none';
+                line.offsetHeight;
+                if (line.classList.contains('line-blue')) {
+                    line.style.animation = 'drawLine 2.5s ease-out forwards';
+                } else {
+                    line.style.animation = 'drawLine 2.5s ease-out forwards';
+                    line.style.animationDelay = '0.8s';
+                }
+            });
+        });
+    </script>
+
+    <style>
+        .ripple {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.6);
+            transform: scale(0);
+            animation: rippleEffect 0.6s linear;
+            pointer-events: none;
+        }
+
+        @keyframes rippleEffect {
+            to {
+                transform: scale(4);
+                opacity: 0;
+            }
+        }
+
+        @keyframes rippleExpand {
+            to {
+                r: 20;
+                opacity: 0;
+            }
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            50% {
+                transform: scale(1.2);
+                opacity: 0.8;
+            }
+        }
+
+        button {
+            position: relative;
+            overflow: hidden;
+        }
+    </style>
+</body>
+
+</html>
